@@ -6,6 +6,8 @@ A PowerShell script that turns **Safe Mode with Networking** into a usable daily
 
 At a previous job, the company laptops loaded the software stacks of two different operating departments at startup. With all of that running, the machines lagged so badly that they were barely usable.
 
+To put a number on it, I once ran a stopwatch on my phone for a full workday, timing every period the laptop was completely frozen. That day was regular development work in Visual Studio, with Docker containers required to run the unit tests. Out of an 8-hour workday, the laptop was completely frozen for **4 hours and 36 minutes**, more than half the day.
+
 Safe Mode with Networking skips almost all of it: Windows only loads the drivers and services listed under
 
 ```
