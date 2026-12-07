@@ -16,6 +16,10 @@ HKLM\SYSTEM\CurrentControlSet\Control\SafeBoot\Network
 
 The catch is that Safe Mode also drops things you need for real work, such as sound, Bluetooth, external monitors and media keys. This script adds exactly those entries to the SafeBoot whitelist, so Windows boots lean but still has everything required for the job.
 
+## Project status
+
+This project is not being developed any further. I put it on GitHub because it means a lot to me. The other developers in my department loved it; the sysadmins hated it.
+
 ## What it whitelists
 
 | Area | What gets added |
