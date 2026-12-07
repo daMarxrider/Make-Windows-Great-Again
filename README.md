@@ -76,5 +76,14 @@ This modifies the boot configuration and the registry. Safe Mode is not meant to
 
 ## Credits
 
-- `GetSafeModeSound.BAT` and its installation instructions come from the *SoundInSafeMode* package that circulated on Windows help forums.
-- [SetACL](https://helgeklein.com/setacl/) by Helge Klein.
+This project builds on two pieces of third-party software:
+
+- **SoundInSafeMode** (`SoundInSafeMode\GetSafeModeSound.BAT` and `InstallationInstructions.txt`)
+  - Original download: [SoundInSafeMode.ZIP on Google Drive](https://drive.google.com/uc?export=download&id=12M9B8JK5EXQYBFbmPHc2lTgdsaI1uTEv) (link taken from the package's own instructions; it may no longer be available)
+  - The package does not name its author. What is known: the files in this copy are dated April 2020, it targets Windows 7, 8.1 and 10, and it enables sound in Safe Mode with Networking by adding the audio device class and the `AudioEndpointBuilder`, `AudioSrv` and `MMCSS` services to the SafeBoot whitelist.
+  - Most likely origin: the BleepingComputer thread [Booting into Safe Mode *with* Sound - How can it be done?](https://www.bleepingcomputer.com/forums/t/690992/booting-into-safe-mode-with-sound-how-can-it-be-done/) (February 2019). In [post #27](https://www.bleepingcomputer.com/forums/t/690992/booting-into-safe-mode-with-sound-how-can-it-be-done/page-2#entry4694856), user **britechguy** published a SetACL-based script with the same steps as `GetSafeModeSound.BAT` (take ownership for the Administrators SID, grant full control, delete and recreate the key, separate 32-bit and 64-bit SetACL builds), and later posts in the thread describe the key checks and `REG DELETE /va` behavior found in the BAT. britechguy credits forum user **jenae** with working out the registry method. The ZIP itself is not posted in that thread, so this attribution is based on the matching content, not a confirmed download source.
+  - If you are the author or know who is, please open an issue so the credit can be corrected.
+- **SetACL** by Helge Klein (freeware)
+  - Homepage: <https://helgeklein.com/setacl/>
+  - Documentation: <https://helgeklein.com/setacl/documentation/command-line-version-setacl-exe/>
+  - Used by `GetSafeModeSound.BAT` to take ownership of the protected audio registry key so it can be recreated.
