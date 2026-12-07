@@ -78,7 +78,7 @@ reg export HKLM\SYSTEM\CurrentControlSet\Control\SafeBoot safeboot-backup.reg
 
 ## Warning
 
-This modifies the boot configuration and the registry. Safe Mode is not meant to be a daily driver: security software, updates and other services that are normally running will not be. Use it at your own risk, and check with your IT department before using it on a company machine.
+This modifies the boot configuration and the registry. Safe Mode is not meant to be a daily driver: security software, updates and other services that are normally running will not be. Use it at your own risk, and check with your IT department before using it on a company machine. If IT says no, ask your manager whether they are willing to take the blame. After all, they suffer too when their team spends half the day staring at a frozen laptop.
 
 ## Credits
 
