@@ -18,7 +18,7 @@ The catch is that Safe Mode also drops things you need for real work, such as so
 
 ## Project status
 
-This project is not being developed any further. I put it on GitHub because it means a lot to me. The other developers in my department loved it; the sysadmins hated it.
+This project is not being developed any further. I put it on GitHub because it means a lot to me. The other developers in my department loved it, the sysadmins hated it.
 
 ## What it whitelists
 
